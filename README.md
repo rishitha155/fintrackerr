@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FinTrack — Financial Dashboard
 
 A modern, responsive financial dashboard built with React, TypeScript, and Tailwind CSS.
@@ -31,3 +32,6 @@ npm run dev
 - `src/data/mockData.ts` — Transaction generator and category config
 - `src/components/dashboard/` — Header, SummaryCards, BalanceTrend, SpendingBreakdown, TransactionsTable, InsightsPanel
 - `src/pages/Index.tsx` — Main layout with tabbed navigation
+=======
+# fintracker
+>>>>>>> 3732ac36262c0c4cd0cdf0237054365adea2a0b5
